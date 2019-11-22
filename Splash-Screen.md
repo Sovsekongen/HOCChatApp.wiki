@@ -15,10 +15,10 @@ View
 
 Presenter
  _.isLoggedIn(Intent intent)_
-    - Checks with FirebaseAuthentication to see if there currently is a firebase-token associated with the instance. If 
-      true the app will go straight to the ChatroomList, if not it will go to login-screen.
-    - The parameter is to check whether or not the MainActivity has been launched with a given intent, for handling 
-      deeplinks.
+    * - Checks with FirebaseAuthentication to see if there currently is a firebase-token associated with the instance. If
+    *   true the app will go straight to the ChatroomList, if not it will go to login-
+    * - The parameter is to check whether or not the MainActivity has been launched with a given intent, for handling 
+    *   deeplinks.
 
 
 Router
